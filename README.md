@@ -10,6 +10,7 @@ https://github.com/LegacyModdingMC/UniMixins
 ### Template of example mod environment setup:
 https://github.com/GTNewHorizons/ExampleMod1.7.10
 
+### MultiMC instance Settings
 - Settings->Java installation->grallvm-jdk-25
 - Settings->Memory->Min=1024,Max=4092
 - Settings->Java arguments:
